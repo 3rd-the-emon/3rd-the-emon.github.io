@@ -1,4 +1,4 @@
-const build="bd8f599f8edec1be0a8d724b369fee8782433779a9b02215ca89807ebb054e22", files=["192.png","512.png","app.webmanifest","assets/index-BDLrEsep.css","assets/index-CRaTUEwe.js","assets/media.worker-DxX-jHtP.js","index.html","licenses.txt"];
+const build="65be2773717953a53b498f43814ac6d3dcb906956bf8761e508ef77fe481035d", files=["192.png","512.png","app.webmanifest","assets/index-BEccKzMm.js","assets/index-BqQIszRf.css","assets/media.worker-DxX-jHtP.js","index.html","licenses.txt"];
 const base = self.registration.scope,
   prefix = "ttstats-web:" + base + ":",
   key = prefix + build;
